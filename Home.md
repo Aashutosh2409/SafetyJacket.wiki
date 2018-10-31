@@ -7,5 +7,10 @@ This project provide following features:
 * detect change in body temperature and
 * navigation light system 
 
+Hardware used:
+Lilypads,
+LED Lights,
+Temp Sensor
+
 
 Members of this project: Aashutosh Singh, Shreyas Rathod, Neel .
