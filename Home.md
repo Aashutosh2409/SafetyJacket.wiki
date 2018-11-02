@@ -5,7 +5,8 @@ Welcome to the SafetyJacket wiki!
 Designing, developing and implementing a wearable Safety Jacket which includes following features:  
 * emergency SMS Service System,
 * detect change in body temperature and
-* navigation light system 
+* navigation light system
+
 The end users of this project would be General Client (above age of 12+ )
 
 **Hardware used:**
