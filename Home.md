@@ -24,6 +24,7 @@ After conducting several interviews with people, it was found that most of them 
 <div align="center">
     <img src="https://github.com/Aashutosh2409/SafetyJacket/blob/master/pics/IMG-4451.JPG" width="433px" height="433px" </img>
 </div>
+[Persona Link](https://docs.google.com/document/d/1323FEvO3eV4_aeu4cV7M7Dez7VBys3h4FDJN8rjHr5U/edit?usp=sharing)
 
 ### **Prototype:**
 [Prototype Link](https://docs.google.com/document/d/1xUoHb0pxNo2E9TZnrGwfKF1KDO9OCkuRYESvdVloXw0/edit?usp=sharing)
