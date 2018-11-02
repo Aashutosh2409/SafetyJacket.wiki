@@ -19,7 +19,6 @@ After conducting several interviews with people, it was found that most of them 
 <div align="center">
     <img src="https://github.com/Aashutosh2409/SafetyJacket/blob/master/pics/IMG-4445.JPG" width="333px" height="433px" </img>
 </div>
-https://github.com/Aashutosh2409/SafetyJacket/blob/master/pics/IMG-4447.JPG
 
 ### **Persona Template:**
 [Persona Link](https://docs.google.com/document/d/1323FEvO3eV4_aeu4cV7M7Dez7VBys3h4FDJN8rjHr5U/edit?usp=sharing)
