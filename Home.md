@@ -21,5 +21,7 @@ Persona Template:
 
 Prototype:
 
+Research/PPT:
+[Presentation Link](https://docs.google.com/presentation/d/1zX2l5vtrtWSMdG258w6XphqivU-9wE83tHLWjmyJeis/edit#slide=id.g443a26e4cb_2_162)
 
 Members of this project: Aashutosh Singh, Shreyas Rathod, Neel .
