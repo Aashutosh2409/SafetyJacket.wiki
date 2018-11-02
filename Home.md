@@ -28,5 +28,6 @@ After conducting several interviews with people, it was found that most of them 
 
 Members of this project: Aashutosh Singh, Shreyas Rathod, Neel .
 <div align="center">
-    <img src="https://github.com/Aashutosh2409/SafetyJacket/blob/master/pics/IMG-4448.JPG" width="333px" height="333px" </img> 
+    <img src="https://github.com/Aashutosh2409/SafetyJacket/blob/master/pics/IMG-4447.JPG" width="333px" height="433px" </img>
+ 
 </div>
