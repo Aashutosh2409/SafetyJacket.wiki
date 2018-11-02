@@ -27,4 +27,6 @@ After conducting several interviews with people, it was found that most of them 
 [Presentation Link](https://docs.google.com/presentation/d/1zX2l5vtrtWSMdG258w6XphqivU-9wE83tHLWjmyJeis/edit#slide=id.g443a26e4cb_2_162)
 
 Members of this project: Aashutosh Singh, Shreyas Rathod, Neel .
-![Group Pic](https://drive.google.com/open?id=15clwnkctAH7DR4AJLK5bvsbgX1s8eVHc)
+<div align="center">
+    <img src="/IMG-4448.JPG" width="333px" height="600px" </img> 
+</div>
