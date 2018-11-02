@@ -15,10 +15,10 @@ LED Lights,
 Temp Sensor
 
 ### **Interview Results:**
-After conducting several interviews with people, it was found that most of them liked idea about LED lights being 
+After conducting several interviews with people, it was found that most of them liked idea about using LED lights on jackets. It can be used 
 
 ### **Persona Template:**
-
+[Persona Link](https://docs.google.com/document/d/1323FEvO3eV4_aeu4cV7M7Dez7VBys3h4FDJN8rjHr5U/edit?usp=sharing)
 
 ### **Prototype:**
 
