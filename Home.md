@@ -33,7 +33,10 @@ After conducting several interviews with people, it was found that most of them 
 ### **Research/PPT:**
 [Presentation Link](https://docs.google.com/presentation/d/1zX2l5vtrtWSMdG258w6XphqivU-9wE83tHLWjmyJeis/edit#slide=id.g443a26e4cb_2_162)
 
-Members of this project: Aashutosh Singh, Shreyas Rathod, Neel .
+### **Video Pitch:**
+[Video Link](https://drive.google.com/drive/u/0/folders/1jSj1fUM1q4G2q3MDBJHE0HP8nRWCr3AU)
+
+Members of this project: Aashutosh Singh, Shreyas Rathod, Neel Patel .
 <div align="center">
     <img src="https://github.com/Aashutosh2409/SafetyJacket/blob/master/pics/IMG-4447.JPG" width="333px" height="433px" </img>
 </div>
