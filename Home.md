@@ -3,16 +3,16 @@ Welcome to the SafetyJacket wiki!
 
 ### **Idea:**
 Design, develop and implementing a wearable Safety Jacket which includes following features:  
-* emergency SMS Service System,
-* detect change in body temperature and
-* navigation light system
+* Emergency SMS Service System,
+* Detect change in body temperature and
+* Navigation light system
 
 The end users of this project would be General Client (above age of 12+ )
 
 ### **Hardware used:**
-1. Lilypads,
-2. LED Lights,
-3. Temp Sensor
+* Lilypads,
+* LED Lights,
+* Temp Sensor
 
 ### **Interview Results:**
 After conducting several interviews with people, it was found that most of them liked idea of using LED lights on jackets. It can be used by a person who is riding a bike or cycling in a city where there is more crowd, to navigate the people who are behind them. The other half also liked the idea of including the feature for old age group people, where jackets detect the sudden change in temperature and if it surpass the threshold point it can send emergency SMS message their relatives or hospital (as per user preference).
