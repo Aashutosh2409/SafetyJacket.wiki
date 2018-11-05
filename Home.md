@@ -37,7 +37,10 @@ After conducting several interviews with people, it was found that most of them 
 [Video Pitch Link](https://drive.google.com/open?id=1RgXFP11X3F5WT16W6_gJLh5HjkN11SnR)
 
 ### **Team:**
-Members of this project: Aashutosh Singh, Shreyas Rathod, Neel Patel .
+Members of this project: 
+* Aashutosh Singh, 
+* Shreyas Rathod, 
+* Neel Patel
 <div align="center">
     <img src="https://github.com/Aashutosh2409/SafetyJacket/blob/master/pics/IMG-4447.JPG" width="333px" height="433px" </img>
 </div>
