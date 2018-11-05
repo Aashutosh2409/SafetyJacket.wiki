@@ -34,7 +34,7 @@ After conducting several interviews with people, it was found that most of them 
 [Presentation Link](https://docs.google.com/presentation/d/1zX2l5vtrtWSMdG258w6XphqivU-9wE83tHLWjmyJeis/edit#slide=id.g443a26e4cb_2_162)
 
 ### **Video Pitch:**
-[Video Link](https://drive.google.com/drive/u/0/folders/1jSj1fUM1q4G2q3MDBJHE0HP8nRWCr3AU)
+[Video Pitch Link](https://drive.google.com/open?id=1RgXFP11X3F5WT16W6_gJLh5HjkN11SnR)
 
 Members of this project: Aashutosh Singh, Shreyas Rathod, Neel Patel .
 <div align="center">
