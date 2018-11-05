@@ -1,5 +1,5 @@
 Welcome to the SafetyJacket wiki!
-# **# Safety Jacket**
+# **# CareWear**
 
 ### **Idea:**
 Design, develop and implementing a wearable Safety Jacket which includes following features:  
