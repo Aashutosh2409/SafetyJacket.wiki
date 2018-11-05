@@ -14,6 +14,8 @@ The end users of this project would be General Client (above age of 12+ )
 * LED Lights,
 * Temp Sensor
 
+[Hardware Price](https://docs.google.com/spreadsheets/d/118XHkytdLDMjw-UH_cw1EiNXOJ5CyCeTAFZ7NT_o554/edit?usp=sharing)
+
 ### **Interview Results:**
 After conducting several interviews with people, it was found that most of them liked idea of using LED lights on jackets. It can be used by a person who is riding a bike or cycling in a city where there is more crowd, to navigate the people who are behind them. The other half also liked the idea of including the feature for old age group people, where jackets detect the sudden change in temperature and if it surpass the threshold point it can send emergency SMS message their relatives or hospital (as per user preference).
 <div align="center">
