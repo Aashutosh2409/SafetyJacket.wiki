@@ -32,7 +32,10 @@ After conducting several interviews with people, it was found that most of them 
 ### **Prototype:**
 [Prototype Link](https://docs.google.com/document/d/1xUoHb0pxNo2E9TZnrGwfKF1KDO9OCkuRYESvdVloXw0/edit?usp=sharing)
 
-### **Research/PPT:**
+### **Research:**
+[Research Link](https://docs.google.com/presentation/d/1ATXyxMxbTOrkGetjV6EXXrjzilw3S1hJKsmniQmNKGQ/edit?usp=sharing)
+
+### **PPT:**
 [Presentation Link](https://docs.google.com/presentation/d/1zX2l5vtrtWSMdG258w6XphqivU-9wE83tHLWjmyJeis/edit#slide=id.g443a26e4cb_2_162)
 
 ### **Video Pitch:**
